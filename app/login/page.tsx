@@ -2,7 +2,7 @@ import React from 'react'
 
 function Login() {
   return (
-    <div>
+    <div className='py-5 px-10'>
       <h1>login sahifasi</h1>
     </div>
   )
